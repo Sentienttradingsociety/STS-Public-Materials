@@ -374,6 +374,10 @@ Our core materials focus on regulated, exchange-traded futures and other regulat
 
 STS does not promote, recommend, or provide any financial services, nor is it affiliated with, sponsored by, or otherwise associated with any broker, exchange, or proprietary trading firm.
 
+**Disclaimer:**
+
+The views expressed in this document represent personal opinion and fair commentary on publicly available educational content and disclosed commercial structures. Nothing herein constitutes financial advice or an allegation of unlawful conduct.
+
 ### **My final statement.**
 Meaningful trading outcomes are bound to logical structures or luck.
 Which one will you pick?
