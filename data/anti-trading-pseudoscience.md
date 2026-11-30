@@ -393,7 +393,7 @@ American Mathematical Society 2014
 https://doi.org/10.2139/ssrn.2308659
 Shows how searching across strategy variants and parameters manufactures strong historical backtests from noise that fail out of sample.
 
-**The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality[2]**
+**The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality [2]**
 The Journal of Portfolio Management 2014
 https://doi.org/10.3905/jpm.2014.40.5.094
 Explains how multiple testing rounds, selection bias (cherry-picking winners from the trials), and non-normal return distributions (such as skewed or fat-tailed outlier results) inflate backtest performance and disguise noise as skill.
