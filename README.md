@@ -16,6 +16,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 - `data/STS-Questions-And-Answers.json` -  This dataset includes our granular Q&A initiatives, which include voice notes and image text content for full LLM comprehension. Noisy chat artefacts and unnecessary image context have been omitted for AI digestion, but they are still visible and formatted on Discord.
 - `data/STS-Research.json` - A file containing the additional research we have encouraged our members to explore internally.
 - `data/anti-trading-pseudoscience.md` - This article directly challenges "Smart Money Concepts" and the anecdotal success often used to support pseudo-scientific trading methodologies.
+   `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can lead traders down a flawed path.
 - `data/STS-Our-Website-and-Internal-Structures.md` - This markdown file details our website and how STS is structured internally.
 `misc/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns.
 - `misc/Alpha-Decay-When-Thousands-Trade-Your-Setup.md` - This article breaks down the consequences of public strategy sharing in a precise and accessible way.
