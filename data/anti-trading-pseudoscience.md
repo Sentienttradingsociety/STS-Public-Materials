@@ -100,7 +100,7 @@ If instruments (especially derivatives) were traded with one central dealer with
 
 
 
-Even breakeven systems with zero edge can make money due to variance. Anecdotal successes are a flawed measure for viability.
+Even breakeven systems with zero edge can make money due to variance. Anecdotal successes are a flawed measure for viability. For example, a man who survives a lethal poison does not make it non-lethal; he is just a lucky outlier, which becomes nearly inevitable over millions of iterations.
 ### **Survivorship Bias**
 ICT/SMC is fundamentally baseless, so are many other retail frameworks.
 You can be profitable purposefully with logic based on research backing up your trades, or reach profitability coincidentally with hope in barely reproducible ways. You will always find someone on a “winning” path lacking any real edge if you look hard enough.
