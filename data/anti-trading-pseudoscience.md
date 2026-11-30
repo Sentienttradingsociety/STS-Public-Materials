@@ -358,7 +358,7 @@ Some will think I am extreme, others may read this and feel anger, but it is you
 This is about you.
 
 If you are struggling and have seen what has surfaced, I gently urge you to detach from common methodologies and engage in real market literature and research.
-Even after reading Trading and Exchanges: Market Microstructure for Practitioners by Larry Harris, followed by Market Microstructure Theory by Maureen O’Hara, your perception of price will change forever, and it will work as a strong filter when building your system.
+Even after reading Trading and Exchanges: Market Microstructure for Practitioners by Larry Harris, followed by the STS public materials, your perception of price and strategies will change forever, and this will act as a strong filter when building your system.
 
 ### **What do I do?**
 If you feel stuck, visit the original, valid material without the fluff.
