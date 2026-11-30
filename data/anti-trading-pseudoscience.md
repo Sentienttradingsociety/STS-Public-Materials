@@ -155,7 +155,7 @@ Many strategies published online have no provable underlying foundation beneath 
 ### **Challenge 1 (Straw-man)**
 > “You make the assertion that ICT doesn’t work.”
 
-I did not make an assertion that ICT doesn’t work; I said it is not viable because it conflicts with market microstructure realities.
+I did not make an assertion that ICT doesn’t work; I said it is not viable because it conflicts with market microstructure realities. Anything can appear to "work" by chance. Baseless methods rely purely on luck, making success rare; shifting to real market mechanics changes the game entirely.
 
 This post includes an equity curve simulation with strategies that have no edge (BE). The simulations display many profitable and many negative outcomes. People can make money from luck (variance) with ICT, but that alone does not provide a persistent edge.
 
