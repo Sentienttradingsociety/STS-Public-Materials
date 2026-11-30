@@ -10,13 +10,13 @@
     "categoryId": "1473400602947223784",
     "category": "Miscellaneous \uD83E\uDDEA",
     "name": "\uD83D\uDD0D︱research",
-    "topic": "**This channel is for peer reviewed papers and institutional books only!**\nAnyone is free to post their favourites here. If you like a member's submission you can give it a \uD83D\uDC4D  and feel free to discuss them in the #trading-chat\uD83D\uDCAC \n\nA note explaining why you like your submission would be fantastic but it's not a requirement!\n\nNo piracy is allowed. If you like a book, name it, don't send pirate e-books here.\n\nA carefully selected list of peer reviewed papers and books have already been published in #Additional Reading & Academic Citation via #education"
+    "topic": "**This channel is for serious papers and institutional books.**\nAnyone is free to post their favourites here. If you like a member's submission you can give it a \uD83D\uDC4D \n\nA note explaining why you like your submission would be fantastic but it's not a requirement!\n\nIf you like a book, name it, don't send pirate e-books here.\n\nA carefully selected list of peer reviewed papers and books have already been published in Academic References in our third class of materials (towards the end of the set)."
   },
   "dateRange": {
     "after": null,
     "before": null
   },
-  "exportedAt": "2026-11-06T13:37:57.3216622+00:00",
+  "exportedAt": "2026-11-30T17:36:48.7040105+00:00",
   "messages": [
     {
       "id": "1421899604718260284",
@@ -73,10 +73,10 @@
               "id": "198197924411211776",
               "name": ".sanchi",
               "discriminator": "0000",
-              "nickname": "Sanchi [Chaos Rising]",
+              "nickname": "Sanchi",
               "color": null,
               "isBot": false,
-              "avatarUrl": "https://cdn.discordapp.com/avatars/198197924411211776/7fc4a17f21fa91b0e75770a03b7c2578.png?size=512"
+              "avatarUrl": "https://cdn.discordapp.com/avatars/198197924411211776/a4e4620df7221645fb5c38ddf57c8ace.png?size=512"
             }
           ]
         }
@@ -182,7 +182,7 @@
       "attachments": [
         {
           "id": "1421899739401683066",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899739401683066/ssrn-2308659.pdf?ex=6aeeac13&is=6aed5a93&hm=5f404356d6ff4996fbe730340dcc4015843ad85e53d3510767d87a47237f1308&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899739401683066/ssrn-2308659.pdf?ex=6b0ef8d3&is=6b0da753&hm=3eaa13ca4e80e0073e9963da911ebdb4290fd1ca64341070c3303662e36b8bb2&",
           "fileName": "ssrn-2308659.pdf",
           "fileSizeBytes": 3030578
         }
@@ -233,7 +233,7 @@
       "attachments": [
         {
           "id": "1421899823140962564",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899823140962564/Behavioral_Decision_Making_-_2023_-_Reis_-_The_value_of_control.pdf?ex=6aeeac27&is=6aed5aa7&hm=c1afd2ac686e800d029c9ccd6f21cbe4ece5924448d57331e459396de2d65591&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1421899823140962564/Behavioral_Decision_Making_-_2023_-_Reis_-_The_value_of_control.pdf?ex=6b0ef8e7&is=6b0da767&hm=7873f471667b2ec0036880013d4f78bd10b1f84c9ac38135b1ea42523cabaff0&",
           "fileName": "Behavioral_Decision_Making_-_2023_-_Reis_-_The_value_of_control.pdf",
           "fileSizeBytes": 517482
         }
@@ -284,7 +284,7 @@
       "attachments": [
         {
           "id": "1422910393420091452",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1422910393420091452/ssrn-4360086.pdf?ex=6aef0d92&is=6aedbc12&hm=e93dbfdea304178cb46daa3df26ac82b68007783fd452373c87a35831c17ca5a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1422910393420091452/ssrn-4360086.pdf?ex=6b0eb192&is=6b0d6012&hm=19330e3f75a4d97562789e6d4a41edbe9387cb04b11b92f63c0ce21ca1f060c6&",
           "fileName": "ssrn-4360086.pdf",
           "fileSizeBytes": 693555
         }
@@ -360,7 +360,7 @@
       "attachments": [
         {
           "id": "1423301197863063562",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423301197863063562/ssrn-603481.pdf?ex=6aef2809&is=6aedd689&hm=b842ff0b21336d7636e83356c9ae26c23da38016a5f4220f94aac7496e15d06d&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423301197863063562/ssrn-603481.pdf?ex=6b0ecc09&is=6b0d7a89&hm=bdf59e4ff8d280a497704b2a0c64e3a46874b512ea98c4d5e4a0a1b3f8754f8b&",
           "fileName": "ssrn-603481.pdf",
           "fileSizeBytes": 547856
         }
@@ -427,7 +427,7 @@
       "attachments": [
         {
           "id": "1423440361581314109",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423440361581314109/Optimal_Stopping_Paper76.pdf?ex=6aef00e4&is=6aedaf64&hm=316f88b34472b7db0855de2abcfd26573df1a184b287a0d6e4438b3f8ae6f67a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1423440361581314109/Optimal_Stopping_Paper76.pdf?ex=6b0ea4e4&is=6b0d5364&hm=1cc66970a7401582d4dca1d1fbf0f31509130fa45130da76c47c695ccc001dde&",
           "fileName": "Optimal_Stopping_Paper76.pdf",
           "fileSizeBytes": 273234
         }
@@ -456,7 +456,7 @@
             },
             {
               "id": "397777069368410123",
-              "name": "",
+              "name": "nka420",
               "discriminator": "0000",
               "nickname": "Nika",
               "color": null,
@@ -497,9 +497,9 @@
       "content": "A book discussing financial market bubbles\n\nhttps://www.cambridge.org/core/books/boom-and-bust/bubble-triangle/69A0FE87E88998B0C2EF57167B4CF235",
       "author": {
         "id": "397777069368410123",
-        "name": "",
+        "name": "nka420",
         "discriminator": "0000",
-        "nickname": "",
+        "nickname": "Nika",
         "color": "#FFFFFF",
         "isBot": false,
         "roles": [
@@ -559,7 +559,7 @@
       "attachments": [
         {
           "id": "1431428006903021598",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428006903021598/HIGH_FREQUENCY_MARKET_MICROSTRUCTURE_NOISE.pdf?ex=6aef0ef7&is=6aedbd77&hm=5312d63e9256aaf7db700e2fb50ded4240e4a01aca4094010267f21cfcde3ffc&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428006903021598/HIGH_FREQUENCY_MARKET_MICROSTRUCTURE_NOISE.pdf?ex=6b0eb2f7&is=6b0d6177&hm=e25b312def5df721fe2cf2d33ac704b381f7003085e153c2301f635bcc9b0ad2&",
           "fileName": "HIGH_FREQUENCY_MARKET_MICROSTRUCTURE_NOISE.pdf",
           "fileSizeBytes": 462998
         }
@@ -610,13 +610,13 @@
       "attachments": [
         {
           "id": "1431428390141038693",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390141038693/image.png?ex=6aef0f52&is=6aedbdd2&hm=04851988353c4ae91210520dd807a92be4135048384af54d3c122e79ee5a8d67&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390141038693/image.png?ex=6b0eb352&is=6b0d61d2&hm=1a33a0e1e9ad7a7e84928887586454929e506e4b7d7e99d93a094203d981a60c&",
           "fileName": "image.png",
           "fileSizeBytes": 35154
         },
         {
           "id": "1431428390480511027",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390480511027/image.png?ex=6aef0f52&is=6aedbdd2&hm=41757d06cb4ba3ff64d8187aeeb0899834fd908a173196a711db0db05c3d8b0a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1431428390480511027/image.png?ex=6b0eb352&is=6b0d61d2&hm=79f0935d3efad78d6738c44630179feabdc8cc907f18eae565c161de2f89ab12&",
           "fileName": "image.png",
           "fileSizeBytes": 43634
         }
@@ -667,7 +667,7 @@
       "attachments": [
         {
           "id": "1465339606684926262",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339606684926262/sr917.pdf?ex=6aef295a&is=6aedd7da&hm=333fb8ca7d7baa3aa71ab54b3389c6910fb119dcfca4f478169d459e7513678c&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339606684926262/sr917.pdf?ex=6b0ecd5a&is=6b0d7bda&hm=bf6eb009cee383a3e69f8955e7f9e064c887237dd3b4333eb75c226e5424b38c&",
           "fileName": "sr917.pdf",
           "fileSizeBytes": 3881868
         }
@@ -718,7 +718,7 @@
       "attachments": [
         {
           "id": "1465339701786317035",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339701786317035/IMG_20260126_133242_956.jpg?ex=6aef2971&is=6aedd7f1&hm=ecdcc1ccbf41a48bbf0acc1b1a3067daf7346af10023d9c06024c2e67b22dae5&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465339701786317035/IMG_20260126_133242_956.jpg?ex=6b0ecd71&is=6b0d7bf1&hm=9d34e0b71249f4e24f0a10339aad2d204342d47c006f8caf853ef0fcc68a2278&",
           "fileName": "IMG_20260126_133242_956.jpg",
           "fileSizeBytes": 110992
         }
@@ -769,7 +769,7 @@
       "attachments": [
         {
           "id": "1465340412183974022",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465340412183974022/AdmatiPfleiderer88.pdf?ex=6aee815a&is=6aed2fda&hm=96a003a94d15b8262e270b4c5f5f0219c50c19c67acf6c2406cc620b746c9f17&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1465340412183974022/AdmatiPfleiderer88.pdf?ex=6b0ece1a&is=6b0d7c9a&hm=dbdf4c141dd02b82856b9713a9aecd05c6c60769777682ff527843aad21d060a&",
           "fileName": "AdmatiPfleiderer88.pdf",
           "fileSizeBytes": 5003936
         }
@@ -826,7 +826,7 @@
       "attachments": [
         {
           "id": "1478979307819896844",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1478979307819896844/JustLogic_A_Comprehensive_Benchmark_for_Evaluating.pdf?ex=6aeeaf51&is=6aed5dd1&hm=97b44c15662cc4d5fd5dd9d150eb74b180e0a8e2e3b35627ebd5bc9fb7f1f968&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1478979307819896844/JustLogic_A_Comprehensive_Benchmark_for_Evaluating.pdf?ex=6b0efc11&is=6b0daa91&hm=6ef1aec58045ed904437f0dbeeb99108971eba5507c8152703c909ca3007fdbb&",
           "fileName": "JustLogic_A_Comprehensive_Benchmark_for_Evaluating.pdf",
           "fileSizeBytes": 2088806
         }
@@ -899,7 +899,7 @@
       "attachments": [
         {
           "id": "1479204027647660235",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1479204027647660235/image.png?ex=6aeed7da&is=6aed865a&hm=1db8c5078cad405dce6321aa6d61ac4c3a2457eec47eece0a4641dbc39fdf13a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1479204027647660235/image.png?ex=6b0e7bda&is=6b0d2a5a&hm=021b6e970d87f72daa7df17af655648110c3832ce0658ac78131f79d43d5d9c6&",
           "fileName": "image.png",
           "fileSizeBytes": 199419
         }
@@ -956,7 +956,7 @@
       "attachments": [
         {
           "id": "1480022912181469317",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480022912181469317/2603.02119v1.pdf?ex=6aee86bf&is=6aed353f&hm=0564b9348070ec35892aacf7354ba9bce14f169a2c381bcd5aacb66d48867670&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480022912181469317/2603.02119v1.pdf?ex=6b0ed37f&is=6b0d81ff&hm=73db41b6c96366958ee9231974b276ed9dc2276ed41cb7978d3c4ec740743477&",
           "fileName": "2603.02119v1.pdf",
           "fileSizeBytes": 1233052
         }
@@ -1007,13 +1007,13 @@
       "attachments": [
         {
           "id": "1480023001381736621",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001381736621/LLMslow_pencil.png?ex=6aee86d5&is=6aed3555&hm=ed042c7507d9deff41822cf78819c2453dd79425a10690023000939541863f5a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001381736621/LLMslow_pencil.png?ex=6b0ed395&is=6b0d8215&hm=b6d5e19ccf7428bccd9c5fba08d6c19db10d9fbebae3c893b7b17bad20fe6c94&",
           "fileName": "LLMslow_pencil.png",
           "fileSizeBytes": 163861
         },
         {
           "id": "1480023001851363418",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001851363418/LLMslow_pencil2.png?ex=6aee86d5&is=6aed3555&hm=d5cf8a48aa0283b67ad6bb2c5802bddbb899a8f3942bcda85dfffac0f13d3b6a&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1480023001851363418/LLMslow_pencil2.png?ex=6b0ed395&is=6b0d8215&hm=45dc857da677d2e3f6de234141ff2d0757012d34ebd8922d8b392ca28c4fcd05&",
           "fileName": "LLMslow_pencil2.png",
           "fileSizeBytes": 127885
         }
@@ -1070,13 +1070,13 @@
       "attachments": [
         {
           "id": "1536514839311028234",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839311028234/sirignano2019.pdf?ex=6aef09b4&is=6aedb834&hm=b1700be07ba5488dce981ee06ccbdfc9fd9584b35073c82b5cf34db4052e9909&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839311028234/sirignano2019.pdf?ex=6b0eadb4&is=6b0d5c34&hm=9976341d02bf3244b627b252d7ab3eb8b3acd49eecc278c8c09c9508271407ee&",
           "fileName": "sirignano2019.pdf",
           "fileSizeBytes": 1452041
         },
         {
           "id": "1536514839659159622",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839659159622/cont2013.pdf?ex=6aef09b4&is=6aedb834&hm=e83bee352a55c750e7c5cdc1a6b3ca8516a484d63e9a80732eeb946a7089ca92&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1536514839659159622/cont2013.pdf?ex=6b0eadb4&is=6b0d5c34&hm=e239222a21f82e1ebb78a31473258dd148b3afb0011921ae4ffae0934d89e9e5&",
           "fileName": "cont2013.pdf",
           "fileSizeBytes": 1441057
         }
@@ -1101,7 +1101,7 @@
               "nickname": "Bozhee",
               "color": null,
               "isBot": false,
-              "avatarUrl": "https://cdn.discordapp.com/avatars/336487801128222720/52881d5a93968fbc28f030f4a956ad9e.png?size=512"
+              "avatarUrl": "https://cdn.discordapp.com/avatars/336487801128222720/ff0cf26689cbb2d6968f1049c4cb3b67.png?size=512"
             },
             {
               "id": "478335820710019073",
@@ -1164,7 +1164,7 @@
       "attachments": [
         {
           "id": "1543129305046065222",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129305046065222/chaboud2014.pdf?ex=6aeeb628&is=6aed64a8&hm=0ec827bcbb3e177bc79482c4e8d0b0aa3d96d00365683f0af0c47127e9eee2c7&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129305046065222/chaboud2014.pdf?ex=6b0f02e8&is=6b0db168&hm=59b066f0e68648046e0990275344a8cb774f9aec541df1685fe4c06a0c9d0329&",
           "fileName": "chaboud2014.pdf",
           "fileSizeBytes": 986747
         }
@@ -1237,7 +1237,7 @@
       "attachments": [
         {
           "id": "1543129438319943820",
-          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129438319943820/king2013.pdf?ex=6aeeb648&is=6aed64c8&hm=073940023ea7bedfeaa25818dc73f4906317a4d93fc116e1e23d3062ecbd65cf&",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1543129438319943820/king2013.pdf?ex=6b0f0308&is=6b0db188&hm=1689a890c2d51d4a4f8e81c8575533018ff5cfe56a89bdc9f50c5c5f6f973b9b&",
           "fileName": "king2013.pdf",
           "fileSizeBytes": 523938
         }
@@ -1269,7 +1269,58 @@
       ],
       "mentions": [],
       "inlineEmojis": []
+    },
+    {
+      "id": "1577005613903384778",
+      "type": "Default",
+      "timestamp": "2026-11-30T16:57:17.702+00:00",
+      "timestampEdited": null,
+      "callEndedTimestamp": null,
+      "isPinned": false,
+      "content": "Provides a statistical framework (White’s Reality Check - a classic) for testing whether the best rule selected after searching over many models actually beats a benchmark or merely reflects data-snooping luck. If you automate your backtesting, looking into this material and asking LLMs about it is essential to reduce illusory final outputs (the benefit you yield depends on how you test your ideas).",
+      "author": {
+        "id": "231881969250598913",
+        "name": "sentienttradingsociety",
+        "discriminator": "0000",
+        "nickname": "SentientRon",
+        "color": "#0088FF",
+        "isBot": false,
+        "roles": [
+          {
+            "id": "1393297380824322048",
+            "name": "SentientRon",
+            "color": "#0088FF",
+            "position": 26
+          },
+          {
+            "id": "1376595477113606156",
+            "name": "Sentient Owners",
+            "color": "#E91E63",
+            "position": 25
+          },
+          {
+            "id": "1377377482902343892",
+            "name": "Knowledge Seekers",
+            "color": "#FFFFFF",
+            "position": 17
+          }
+        ],
+        "avatarUrl": "https://cdn.discordapp.com/avatars/231881969250598913/591ea42f9528877deac6b09745316c53.png?size=512"
+      },
+      "attachments": [
+        {
+          "id": "1577005613534416946",
+          "url": "https://cdn.discordapp.com/attachments/1421893986347388998/1577005613534416946/white2000.pdf?ex=6b0efc6d&is=6b0daaed&hm=d70f4ca7add7d53ea6e9a653300b38235e0e6570532089e387ff1d598b414652&",
+          "fileName": "white2000.pdf",
+          "fileSizeBytes": 286129
+        }
+      ],
+      "embeds": [],
+      "stickers": [],
+      "reactions": [],
+      "mentions": [],
+      "inlineEmojis": []
     }
   ],
-  "messageCount": 21
+  "messageCount": 22
 }
