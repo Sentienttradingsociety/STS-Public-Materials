@@ -330,7 +330,7 @@ SMC imitates depth without actually having depth. This is why it survives amongs
 A false breakout sounds technical and boring while a “liquidity sweep” sounds profound to many. That is the dress up.
 
 ### **Some will state**
-> “You can say this with majority of retail strategies, not just ict”
+> “You can say this with the majority of retail strategies, not just ict”
 That is the point.
 
 To save time and money, it is good to prioritise “is this framework logical” versus “what do people think” or “what does my backtest say?”.
