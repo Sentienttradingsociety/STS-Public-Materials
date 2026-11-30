@@ -64,7 +64,7 @@ While I respect Iman's exposure of frauds, a trader who relies or falls back on 
 
 **Educators tend to use phrases that imitate precision without the underlying substance.**
 
-Take a look here; it takes five minutes at most to verify what I am saying, and so many gurus rely on it. All the evidence behind my claims will be referenced towards the end of the document, as all claims should stand up to scrutiny.
+It takes five minutes at most to verify what I am saying, and so many gurus rely on it. The core evidence behind my claims will be referenced towards the end of the document.
 
 ### 1.3 Why ImanTrading?
 
@@ -109,6 +109,8 @@ The views expressed in this post represent personal opinion and fair commentary 
 https://medium.com/@SentientTradingSociety/if-you-want-to-understand-markets-read-this-material-2a761a420d54?sharedUserId=SentientTradingSociety
 
 Deviating from the science can feel easier at the start, but spending multiple years trying to "figure out" how to apply a pseudo-science is that much more costly (and sunk cost masks that). And most do not yield and retain any material benefit despite their persistence.
+
+anti-trading-pseudoscience-2.md only scratches the surface; anti-trading-pseudoscience.md dives deeper, using statistical theory and Monte Carlo simulations to substantiate our core claims against unfalsifiable trading theory and carries other essential lessons.
 
 The rest of the document is dedicated solely to listing my claims so they remain verifiable to all readers.
 
