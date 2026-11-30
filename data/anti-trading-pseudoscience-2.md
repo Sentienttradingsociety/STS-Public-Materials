@@ -114,6 +114,26 @@ anti-trading-pseudoscience-2.md only scratches the surface; anti-trading-pseudos
 
 The rest of the document is dedicated solely to listing my claims so they remain verifiable to all readers.
 
+## References
+**Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance**
+American Mathematical Society 2014
+https://doi.org/10.2139/ssrn.2308659
+Shows how searching across strategy variants and parameters manufactures strong historical backtests from noise that fail out of sample.
+
+**The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality**
+The Journal of Portfolio Management 2014
+https://doi.org/10.3905/jpm.2014.40.5.094
+Explains how multiple testing rounds, selection bias (cherry-picking winners from the trials), and non-normal return distributions (such as skewed or fat-tailed outlier results) inflate backtest performance and disguise noise as skill.
+
+**A Reality Check for Data Snooping**
+Econometrica 2000 
+https://doi.org/10.1111/1468-0262.00152 
+Provides a statistical framework (White's Reality Check - a classic) for testing whether the best rule selected after searching over many models actually beats a benchmark or merely reflects data-snooping luck. If you automate your backtesting, looking into this material and asking LLMs about it is essential to reduce illusory final outputs (the benefit you yield depends on how you test your ideas).
+
+**Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. The Journal of Finance 2002**
+https://doi.org/10.1111/0022-1082.00163 
+A straightforward paper that demonstrates how data-snooping across a large universe of technical trading rules distorts apparent historical profitability once tested properly against random noise. It uses concepts shown in A Reality Check for Data Snooping while executing this.
+
 ## 2 Key Quotes (Evidence)
 
 ### 2.1 Verifiable verbatim from ImanTrading's website to verify my claims; the key issues are also outlined where beneficial.
