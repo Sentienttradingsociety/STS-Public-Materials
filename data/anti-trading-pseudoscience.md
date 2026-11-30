@@ -308,7 +308,7 @@ https://www.reddit.com/r/Trading/comments/1qmr3na/i_backtested_fair_value_gaps_h
 Surprisingly, an “FVG” can appear to signal inefficient price movement when defined mechanically. In reality, there is no genuine “gap in fair value”; the limitation lies in the framework itself rather than in the formation.
 In our work, we see this as a local “time series inefficiency”, where buyers or sellers exceed the liquidity provided within a given time slot (a single bar), with a lack of immediate reversion, which can be caused by adverse selection and other microstructural effects. But coincidences are not enough to beat financial markets.
 
-Tests like the ones I have linked isolate the formation rather than disprove the process.
+Tests like the ones I have linked isolate the formation rather than disprove the process. This is why we expose the weaknesses of the foundations they sit on.
 
 ## **Part 7: Accepting or rejecting the framework itself is far more important.**
 ### **Why?**
