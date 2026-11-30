@@ -1,5 +1,5 @@
 # STS-Public-Materials
-A trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
+A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 Founded by the Sentient Trading Society.
 
 ## Provenance
