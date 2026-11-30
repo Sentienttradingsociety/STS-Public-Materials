@@ -252,7 +252,15 @@ This is one example out of many nonsense discretionary frameworks.
 But since many traders use SMC, the potential for anomalous outlier performance is far greater, contributing to the illusion of efficiency.
 As our article states: “the same principles apply to any trading framework built on weak logic.”
 Unfortunately many traders are interested in gurus instead of reading real market literature.
-Let us revisit this with probability theory (statistics).
+
+## The Empirical Shakedown
+Treating a lucky run, screenshot, or a cherry-picked backtest as proof of an SMC edge falls straight into the trap of backtest overfitting and data snooping [1, 2, 3, 4 - referenced toward the end of the article].
+
+As Bailey, Borwein, López de Prado, and Zhu (2014) demonstrate in Pseudo-Mathematics and Financial Charlatanism [1], testing without proper controls makes illusory results easy to find in-sample while failing out of sample, and Sullivan, Timmermann, and White (2002) show how data snooping distorts technical trading performance across large search spaces [4].
+
+This peer-reviewed work, paired with our Monte Carlo simulations and order book mechanics, makes the lesson accessible: a large outlier or nice-looking backtest does not rescue a framework built on loose definitions and weak market logic.
+
+Look past the dress-up. Once you see it, you cannot unsee it.
 
 ## **Part 5: Probability Theory and Statistics (Important)**
 The Infinite Monkey Theorem suggests that if you have enough “monkeys” (traders) hitting keys (buying/selling) at random, one will eventually “type” a perfect equity curve.
@@ -276,10 +284,11 @@ The more choices a system allows, the easier it is to accidentally find patterns
 
 
 ### **Think of SMC like fractional distillation**
-You have a range of temperatures where you can extract a substance (profitable, efficient strategies) instead of the specific temperature required. It’s only a loose guide. That’s similar to data snooping and the other data science flaws when applied. The point is, you might still get the substance you need from the distillation process, but a lot of excess time and energy is wasted because you don’t apply the correct amount of heat to get the desired substance, as the framework requires guesswork.
+You have a range of temperatures where you can extract a substance (profitable, efficient strategies) instead of the specific temperature required. It's only a loose guide. That's similar to data snooping and the other data science flaws when applied.\\The point is, you might still get the substance you need from the distillation process by chance, but a lot of excess time and energy are wasted because you aren't supplied with the correct temperatures to apply the right amount of heat to get the desired substance, as the framework requires guesswork.
 
-Decent, unoriginal techniques, but a lot of noise during the application. Whether that noise positively or negatively impacts the trader is unquantifiable on a case by case basis. Costs will do most of the damage.
-If you want to know how prices really work look at market literature (books) and peer reviewed papers talking about liquidity provision, price discovery and market auctions for the truth.
+Decent, unoriginal techniques, but a lot of noise during the application.\\Whether that noise positively or negatively impacts the trader is unquantifiable on a case by case basis. Costs will do most of the damage.
+
+If you want to know how prices really work look at market literature (books) and peer-reviewed papers talking about liquidity provision, price discovery and market auctions for the truth.
 
 You can have Supply and Demand with Sam Seiden on Windows XP (in 2006) or you can have “Order Blocks” paired with a high-variance framework in the mid 2010s.
 
@@ -377,6 +386,26 @@ STS does not promote, recommend, or provide any financial services, nor is it af
 **Disclaimer:**
 
 The views expressed in this document represent personal opinion and fair commentary on publicly available educational content and disclosed commercial structures. Nothing herein constitutes financial advice or an allegation of unlawful conduct.
+
+## References
+**Pseudo-Mathematics and Financial Charlatanism: The Effects of Backtest Overfitting on Out-of-Sample Performance [1]**
+American Mathematical Society 2014
+https://doi.org/10.2139/ssrn.2308659
+Shows how searching across strategy variants and parameters manufactures strong historical backtests from noise that fail out of sample.
+
+**The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality[2]**
+The Journal of Portfolio Management 2014
+https://doi.org/10.3905/jpm.2014.40.5.094
+Explains how multiple testing rounds, selection bias (cherry-picking winners from the trials), and non-normal return distributions (such as skewed or fat-tailed outlier results) inflate backtest performance and disguise noise as skill.
+
+**A Reality Check for Data Snooping [3]**
+Econometrica 2000 
+https://doi.org/10.1111/1468-0262.00152 
+Provides a statistical framework (White's Reality Check - a classic) for testing whether the best rule selected after searching over many models actually beats a benchmark or merely reflects data-snooping luck. If you automate your backtesting, looking into this material and asking LLMs about it is essential to reduce illusory final outputs (the benefit you yield depends on how you test your ideas).
+
+**Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. The Journal of Finance 2002 [4]**
+https://doi.org/10.1111/0022-1082.00163 
+A straightforward paper that demonstrates how data-snooping across a large universe of technical trading rules distorts apparent historical profitability once tested properly against random noise. It uses concepts shown in A Reality Check for Data Snooping while executing this.
 
 ### **My final statement.**
 Meaningful trading outcomes are bound to logical structures or luck.
