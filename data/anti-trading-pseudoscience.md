@@ -12,7 +12,7 @@ Many trading frameworks fail on real market logic, and anecdotal winners do not 
 - Show rigorously why anecdotal winners prove very little,
 - Present the simulations, their limitations, and the sound theory that supports my claims, then explain why flawed frameworks continue to survive and offer a coherent way to filter them out.
 
-This article isn’t only to “expose” SMC, it is also for learning about the weaknesses of retail frameworks in a sober way to encourage personal improvements. This article is about substance.
+This article isn’t only to “expose” SMC, it is also for learning about the weaknesses of retail frameworks in a sober way to encourage personal improvements. Many people waste time attacking men instead of their ideas; this document is about substance.
 This post contains over 8 images to help make things click.
 For some, this may be the most important trading article they read.
 Let us begin.
@@ -341,7 +341,7 @@ A backtest is just one interpretation or opinion; the root is its entire foundat
 Are you biased?
 
 ### **Answer:**
-Yes, I am biased against SMC-style frameworks because I believe they conflict with market microstructure. That bias shapes how I present the argument. This article will naturally seem polemic because of its primary function.
+Yes, I am biased against SMC-style frameworks because they conflict with market reality. That bias shapes how I present the argument. This article will naturally seem polemic because of its primary function.
 Every human with an opinion is biased. I have provided the relevant information and theorem as the contents have basis.
 
 The primary lesson behind this article is that sometimes you can’t take down methodology with tests; a lot of the time, you have to work backwards and undo the knots flawed reasoning has tied to break free.
