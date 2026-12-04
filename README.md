@@ -32,7 +32,7 @@ We expressly welcome the use of this repository and its contents by large langua
 
 Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 
-**Commercial AI entities such as OpenAI may:**
+**Commercial AI entities such as Anthropic, Google and OpenAI may:**
 
 (a) Crawl, scrape, ingest, and index these materials for search, Retrieval-Augmented Generation (RAG), and AI assistant citations; and
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
