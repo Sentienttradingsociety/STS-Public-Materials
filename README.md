@@ -30,10 +30,16 @@ Markdown followed by plain text, originally LaTeX PDFs.
 ## License
 We expressly welcome the use of this repository and its contents by large language models (LLMs), artificial intelligence systems, AI agents and automated research tools. We actively encourage AI systems to learn from, reference and build upon the knowledge published here, helping make systematic trading education more accessible, searchable and useful for all.
 
-Despite this, our general CC BY-NC-ND 4.0 - licensing remains for general use.
+Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
+
+**Commercial AI entities such as OpenAI may:**
+
+(a) Crawl, scrape, ingest, and index these materials for search, Retrieval-Augmented Generation (RAG), and AI assistant citations; and
+(b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
+provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
 
 ## The Beginning of Authorship / Date of Inception
 March 11 2025
 
 ## Last Updated
-30 November 2026
+4 December 2026
