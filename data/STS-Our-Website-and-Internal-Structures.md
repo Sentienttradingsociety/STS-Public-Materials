@@ -52,7 +52,44 @@ https://www.sentienttradingsociety.com/private-materials
 This page describes the content available to Private STS Students:
 This page is split into two categories:
 The main trading materials set and the mentee-exclusive materials.
-We compare the materials side by side on-site:
+### Those who have the private materials gain access to the following:
+#### Microstructure Foundations STT, Volume 1
+Volume 1 goes over market microstructure, disarming the misconceptions that bias relies on and establishing market realities with the relevant evidence before moving on to our core techniques and reasoning.
+This section explains how markets function beneath the price, covering order-flow mechanics and dynamics, liquidity, price discovery, and more. It then connects these foundations to private STS entry logic, trading sessions and backtesting quality before moving on to Volume 2.
+
+#### Microstructure Foundations STT, Volume 2
+Volume 2 goes over our main foundational techniques, price structures, entry logic and reasoning. We do this by introducing the core STS techniques and their mechanical sequences, including defined price structures and detailed entry models. We also cover target setting, stop placement and trailing, order management, predefined position scaling strategies and techniques to reduce entry quality degradation.
+
+#### Microstructure Foundations STT, Volume 3
+Volume 3 breaks down the origin of the techniques shown in the previous volumes while also showing a workflow example (notes from Ron).
+This section also shows ways to improve existing entries with volume data and reduce transaction costs. This section spends time on data resolution, volume-distribution heuristics, market mechanics (such as stop cascade realities), including simulation and worked examples.
+
+#### The Deductive Quantitative Approach of STS
+Builds on the core psychology material to establish how STS approaches trading, reasoning and strategy design. DQA exposes common mistakes and misclassifications, then covers deductive and inductive reasoning, quantification, logical optimisation, metacognition, and how STS approaches each.
+
+#### Capital Partitioning, Capital Optimisation, Risk Isolation, and Risk
+This section goes over STS’s internal approaches for organising capital around separate strategies and containing cross-strategy risk. We cover capital partitioning, risk isolation, strategy decay, withdrawal optimisation, reinvestment and capital-growth models, risk calculations, leverage and margin, and more with worked examples.
+
+#### Transaction Costs
+This section explains how costs affect trade outcomes and consume strategy expectancy. Here we introduce our cost-to-edge ratios and compare practical cost managing techniques, with explanations regarding choosing defensible execution assumptions.
+
+#### Indicators
+This section explains how indicators are calculated, how their different classes behave, and where they can add value as filters and execution aids. Covers lag, indicator selection and sourcing, practical examples, and setting rules designed to limit curve-fitting.
+
+#### What to Do After You Finish the Material
+This section gives set tasks for study with numbers for approaching strategy assembly, testing, and deployment, turning the material into a structured path for independent idea development and strategy building. We do this by expressing our standards regarding in-sample and out-of-sample testing, sample sizes, cost and execution checks, stress testing, and objective criteria for pausing, continuing or retiring a strategy.
+
+#### The Expanded Edition Guidance
+A manual which saves hours of study time, making the transition from public materials to the expanded version seamless before moving on to the private set.
+
+#### Mindset Alignment & Networking Proficiency
+Develops the wider professional mindset behind long-term progress. We then provide practical frameworks for identifying and approaching high-signal peers, conducting professional outreach, vetting connections, and assembling a strong professional network to build relationships of the utmost quality, which you can use to develop yourself both inside and outside trading.
+
+#### STS’s Proprietary AI Integration Frameworks & Instructions
+We provide an accessible context-building system which contains over 100,000 characters of context to load into LLM memory, giving AI assistants a better understanding of the STS material and your work. Members can use the structured prompts and context files to ask more specific questions and examine answers more critically.
+
+Plus additional sections and materials.
+Below compare the materials side by side:
 #### Public STS vs Private STS
 Public STS: The foundations, openly shared. Under an CC BY-NC-ND 4.0 licence
 Private STS: The complete methodology, reserved exclusively for approved private members
