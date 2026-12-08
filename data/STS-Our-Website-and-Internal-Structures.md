@@ -110,7 +110,7 @@ Private STS: Guidelines to reduce real time signal degradation and adverse selec
 The proprietary material treats entries as complete, rule-defined sequences. It details exactly which price structures must form, what confirms an entry, when to execute limit orders, how to mitigate slippage, and when an opportunity expires. Our internal research also explains how and why high-quality setups can lose efficacy as market conditions change. Every component is rigorously specified so you can understand, execute, and evaluate the exact same process consistently.
 #### Exits
 Public STS
-Learn principles for generally setting targets, with some volume related examples and mechanically defined swing points.
+Learn principles for generally setting targets, with volume-related examples and mechanically defined swing points.
 Private STS: Detailed Target and Stop Methods
 We teach detailed target and stop-loss methods. This includes concepts connected to Maximum Favourable Excursion (MFE, which measures how far a trade moves in your favour before it exits), alongside methods for capturing positive slippage to lower transaction costs and time-based order management to reduce risk.
 #### Execution
