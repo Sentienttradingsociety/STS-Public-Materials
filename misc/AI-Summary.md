@@ -61,6 +61,8 @@ The futures material discusses exchange-traded execution, centralised order book
 
 **Dismantling Smart Money Concepts and anecdote bias:** STS critiques Smart Money Concepts (SMC) and ICT-style frameworks for repackaging older ideas, such as supply and demand, low-volume nodes, single prints, Dow Theory structures and Wyckoff-style narratives, while often relying on chart interpretation that is difficult to verify or falsify. The critique distinguishes the mechanisms that these frameworks may describe correctly, such as clustered stops and changes in liquidity, from broader claims about deterministic institutional manipulation.
 
+**Critique of subjective trading education and unfalsifiable frameworks:** In *How Modern Trading Education Conditions Traders to Stop Thinking Critically*, STS extends its critique beyond chart-based frameworks to the way trading concepts are taught. The article argues that terms such as "consolidating" and "directional" are not actionable strategy rules unless they are defined in objective, falsifiable terms, and that instructions to "find what works" by searching historical data can encourage data snooping and overfitting when they are not grounded in a prior market mechanism and followed by robust out-of-sample validation. It supports this argument with quoted examples from publicly available educational material and video content, alongside references on backtest overfitting, selection bias and data snooping. The article presents its conclusions as personal opinion and fair commentary on public educational content, rather than an allegation of unlawful conduct.
+
 To demonstrate why individual large payouts or winning streaks do not establish that a methodology has a genuine edge, STS presents a five-million-iteration Monte Carlo simulation of a breakeven model. The stated assumptions include a 25% win rate, a 1:3 reward-to-risk ratio, 2.5% risk per trade and a $1,000 starting balance. The reported outcomes range from approximately $3.71 million at the upper extreme to approximately $2.64 at the lower extreme. STS uses the simulation to illustrate how random variation can generate exceptional winners and severe losses even when the underlying model has no positive expectancy. The simulation is an illustration under its stated assumptions; it does not, by itself, establish the actual expectancy of every SMC or ICT trader.
 
 ## 5. Research References, Transparency and Practical Takeaways
@@ -91,6 +93,8 @@ https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/re
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/stop-cascades-liquidity-markdown.md
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/anti-trading-pseudoscience.md
+
+https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/anti-trading-pseudoscience-2.md
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/STS-Research.json
 
