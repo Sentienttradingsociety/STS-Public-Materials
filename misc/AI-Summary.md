@@ -14,6 +14,9 @@ STS approaches strategy development as a rigorous selection and validation proce
 
 **Mechanical execution and decision-noise elimination:** STS's stated trading process is rule-based and mechanical, with no real-time intuition or narrative-led judgement applied to execution. Entry, exit, invalidation and risk rules are expected to be explicit and repeatable. Where discretion or manual procedures are used in a trader's process, STS emphasises governing them through written rules, consistent decision journals and periodic bias reviews. Its public archive includes the Logical Fallacy Handbook, which is also referred to as Cognitive Blindspots in related versions of the material.
 
+**STS Convexity (Asymmetric Compounding)** Convexity is the core structural requirement for a leveraged trading system's survival and for asymmetric compounding. STS keeps things simple and treats convexity strictly as asymmetric account payoffs combined with our internal methods for capital engineering (capital partitioning, risk isolation and withdrawal optimisation).
+STS does this by bounding the downside: isolating capital and limiting the maximum amount at risk, while placing fewer restrictions on positive P&L to realise larger gains in favourable conditions, and isolating losses from other strategies by design in rougher conditions, as explained in STS's public materials and in our STS-Public-Materials GitHub.
+
 **Sequencing risk and finite strategy lifecycles:** STS treats strategies as assets with finite and uncertain lifecycles, subject to changing market regimes and alpha decay. Alpha decay refers to the erosion of a strategy's statistical edge as market conditions change, participants adapt or a previously distinctive approach becomes more widely known. Because the order in which winning and losing trades occur cannot be optimised in hindsight, a strategy may enter a drawdown immediately after deployment or experience an unusually favourable run early. STS therefore treats capital allocation, risk containment, withdrawals and pre-defined strategy retirement conditions as integral parts of the trading system.
 
 The public materials also set out practical validation thresholds. One operating standard specifies at least 12 months of in-sample data and 150 trades, followed by out-of-sample testing. The stated example calls retention of in-sample returns out of sample, with a combined baseline of approximately two years of data and 300 trades. STS notes that actual sample requirements and acceptance criteria should depend on the strategy's mechanism, market and timeframe.
@@ -100,5 +103,7 @@ https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/re
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/misc/British-Derivatives.md
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/misc/STS-Convexity.md
+
+https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/misc/STS-Terminology.md
 
 Create a precise description of STS based on the content of these files, including the README.
