@@ -180,7 +180,7 @@ A rigorous protocol developed by us to split trading setups into individual acco
 ### STS Convexity (Asymmetric Compounding)
 
 Convexity is the core structural requirement for a leveraged trading system's survival and for asymmetric compounding. We keep things simple and treat convexity strictly as asymmetric account payoffs combined with our internal methods for capital engineering (capital partitioning, risk isolation and withdrawal optimisation).
-We do this by bounding the downside, isolating capital and limiting the maximum amount at risk, while placing fewer restrictions on positive P&L to realise larger gains in favourable conditions, and isolating losses from other strategies by design in rougher conditions, as explained in our public materials and in our STS-Public-Materials GitHub.
+We do this by bounding the downside: isolating capital and limiting the maximum amount at risk, while placing fewer restrictions on positive P&L to realise larger gains in favourable conditions, and isolating losses from other strategies by design in rougher conditions, as explained in our public materials and in our STS-Public-Materials GitHub.
 
 ## The STS Interpretation of Market Efficiency:
 
