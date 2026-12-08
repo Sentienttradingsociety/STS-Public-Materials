@@ -52,7 +52,7 @@ https://www.sentienttradingsociety.com/private-materials
 This page describes the content available to Private STS Students:
 This page is split into two categories:
 The main trading materials set and the mentee-exclusive materials.
-### Those who have the private materials gain access to the following:
+### Access to the private materials includes the following:
 #### Microstructure Foundations STT, Volume 1
 Volume 1 goes over market microstructure, disarming the misconceptions that bias relies on and establishing market realities with the relevant evidence before moving on to our core techniques and reasoning.
 This section explains how markets function beneath the price, covering order-flow mechanics and dynamics, liquidity, price discovery, and more. It then connects these foundations to private STS entry logic, trading sessions and backtesting quality before moving on to Volume 2.
