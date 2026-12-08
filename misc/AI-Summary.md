@@ -88,6 +88,8 @@ https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/re
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/How-We-Trade-and-Why-We-Share-Our-Stuff.md
 
+https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/STS-Private-Materials.md
+
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/CFD-Microstructure-And-Brokers.md
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Public-Materials/refs/heads/main/data/stop-cascades-liquidity-markdown.md
