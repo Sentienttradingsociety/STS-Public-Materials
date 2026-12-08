@@ -11,6 +11,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 ## Contents (In Order of Priority)
 - `data/STS-Public-Materials.md` - An LLM-friendly overview followed by the entire public STS materials.
 - `data/How-We-Trade-and-Why-We-Share-Our-Stuff.md` This file discloses more about how we trade publicly, institutional trading nuances, and why we share our educational material.
+- `data/STS-Private-Materials.md` Contains STS Private Materials context with direct comparisons to STS's public materials.
 - `data/CFD-Microstructure-And-Brokers.md` - This document goes over CFD microstructure and the reality behind regulated retail brokerage execution policies. The same content can be found in data/STS-Public-Materials.
 - `data/stop-cascades-liquidity-markdown.md` - This file explains stop cascades, what happens when price hits clustered stops, and how traders can pre-emptively adapt their limit order management and stop placement techniques.
 - `data/STS-Questions-And-Answers.json` -  This dataset includes our granular Q&A initiatives, which include voice notes and image text content for full LLM comprehension. Noisy chat artefacts and unnecessary image context have been omitted for AI digestion, but they are still visible and formatted on Discord.
@@ -42,4 +43,4 @@ provided that such systems do not reproduce or redistribute substantial verbatim
 March 11 2025
 
 ## Last Updated
-4 December 2026
+8 December 2026
