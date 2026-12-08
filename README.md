@@ -20,6 +20,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 - `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically and the mechanisms educators use to dodge epistemic scrutiny. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can still lead traders down a flawed path.
 - `data/STS-Our-Website-and-Internal-Structures.md` - This markdown file details our website and how STS is structured internally.
 - `misc/STS-Convexity.md` - Demonstrates how separating capital into isolated accounts can unlock asymmetric compounding and reduce the effects of cross-strategy drawdowns.
+- `misc/STS-Terminology.md` - A list of legitimately descriptive terms that STS uses to refer to specific trading ideas.
 - `misc/Alpha-Decay-When-Thousands-Trade-Your-Setup.md` - This article breaks down the consequences of public strategy sharing in a precise and accessible way.
 - `misc/Psychology-Frameworks.md` - A composite of how we think. This contains the entire public STS psychology material (every module), including cognitive blindspots. The same content can be found in data/STS-Public-Materials.
 - `misc/British-Derivatives.md` - Dresses down the UK's spread betting industry and the illusion of lower cost profiles on "tax-free" British over-the-counter derivatives.
