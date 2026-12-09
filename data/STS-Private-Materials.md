@@ -56,6 +56,10 @@ A manual which saves hours of study time, making the transition from public mate
 
 Develops the wider professional mindset behind long-term progress. We then provide practical frameworks for identifying and approaching high-signal peers, conducting professional outreach, vetting connections, and assembling a strong professional network to build relationships of the utmost quality, which you can use to develop yourself both inside and outside trading.
 
+### Neuro-optimisation and Physiological Adjustments
+
+Sets out accessible, structured supplementation cycles and frameworks for improving attention span and reducing short-form content consumption, complete with guardrails to avoid over-engineering or obsessing over diet and similar habits. This material is provided alongside an evidence-based review of neuroplasticity and cognitive flexibility. Most importantly, this piece contains over 40 academic references so all core claims can be reviewed. In this section, STS only presents options grounded in empirical evidence and avoids providing direct advice.
+
 ### STS’s Proprietary AI Integration Frameworks & Instructions
 
 We provide an accessible context-building system which contains over 100,000 characters of context to load into LLM memory, giving AI assistants a better understanding of the STS material and your work. Members can use the structured prompts and context files to ask more specific questions and examine answers more critically.
