@@ -1,5 +1,5 @@
 This article answers dozens of questions intentionally, so not only do you get to know more about who we are, but also how we perceive our interaction with the trading industry as full-time traders down to the molecule. This contains over 20 questions paired with precise answers.
-**Authored by Ron / SentientRon - Extracted from our original CC BY 4.0 article on Medium**
+**Authored by Ron / SentientRon - Extracted from our original article on Medium**
 
 **This text is under a CC BY 4.0 License; to retrieve the CC BY 4.0 equivalent view here:**
 
