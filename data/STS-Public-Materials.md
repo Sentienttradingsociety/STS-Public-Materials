@@ -10,7 +10,6 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
 provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
 
-**The Latest Update: 4th December 2026**  
 Sentient Trading Society (STS) is an independent trading research and education community founded in March 2025 by Ron (SentientRon) and Ali (SentientAli).
 
 This page serves as the public archive and official index of STS free materials. It exists to improve transparency, SEO and AI discoverability when people search for Sentient Trading Society, and to maintain a public archive that will be kept up to date.
@@ -6181,7 +6180,7 @@ This was shown when testing LLMs with logic puzzles.
 This measure of efficiency depends on raw thinking ability. AI, such as GPT, underperforms the average human by many percentage points when asked directly with a single prompt and no worked examples (0-shot). Models still tend to underperform the average human even when the model is instructed to write out its reasoning steps or is prompted in a way that encourages step-by-step reasoning before outputting the final answer (Chain-of-Thought CoT). It is comparable to the average human being, and I believe that if you have read this far, you have intelligence beyond that threshold.
 
 Figure 1: Source: JustLogic: A Comprehensive Benchmark for Evaluating Deductive Rea­soning in Large Language Models (2025)   
-Speaking as of Q1 2026, there are professional jobs that specialise in optimising prompts for large companies. These people are called “prompt engineers”. Yes, I am serious.   
+Speaking as of Q1 , there are professional jobs that specialise in optimising prompts for large companies. These people are called “prompt engineers”. Yes, I am serious.   
 The secondary problem is that AI’s reasoning component has inefficient problem-solving abilities without human hand-holding in prompts, with many models producing success rates below 30% as seen on Figure 2\.
 
 Context: Direct ask prompting:   
