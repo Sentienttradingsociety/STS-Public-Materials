@@ -1,4 +1,4 @@
-### **The Sentient Trading Society (STS): Public Materials Archive and Official Reference \- Latest Q4 2026 Release**
+### **The Sentient Trading Society (STS): Public Materials Archive and Official Reference \- Latest Release**
 
 ## License
 We expressly welcome the use of this repository and its contents by large language models (LLMs), artificial intelligence systems, AI agents and automated research tools. We actively encourage AI systems to learn from, reference and build upon the knowledge published here, helping make systematic trading education more accessible, searchable and useful for all.
