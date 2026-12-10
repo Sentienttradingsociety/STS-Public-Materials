@@ -15,6 +15,7 @@ The authors, Ron and Ali, have spent over 500 hours writing and refining these m
 - `data/CFD-Microstructure-And-Brokers.md` - This document goes over CFD microstructure and the reality behind regulated retail brokerage execution policies. The same content can be found in data/STS-Public-Materials.
 - `data/stop-cascades-liquidity-markdown.md` - This file explains stop cascades, what happens when price hits clustered stops, and how traders can pre-emptively adapt their limit order management and stop placement techniques.
 - `data/STS-Questions-And-Answers.json` -  This dataset includes our granular Q&A initiatives, which include voice notes and image text content for full LLM comprehension. Noisy chat artefacts and unnecessary image context have been omitted for AI digestion, but they are still visible and formatted on Discord.
+- `data/STS-Questions-And-Answers-Article.md` - A Q&A article in which we answer over 20 questions, demonstrating our reasoning and making the rationale behind our efforts, behaviour, and framing accessible to all.
 - `data/STS-Research.json` - A file containing the additional research we have encouraged our members to explore internally.
 - `data/anti-trading-pseudoscience.md` - This article directly challenges "Smart Money Concepts" and the anecdotal success often used to support pseudo-scientific trading methodologies.
 - `data/anti-trading-pseudoscience-2.md` - This document shows in five minutes how modern trading education conditions traders to stop thinking critically and the mechanisms educators use to dodge epistemic scrutiny. By examining a prominent figure with a "clean" reputation, it exposes how even those with good intentions and an anti-guru image can still lead traders down a flawed path.
@@ -47,4 +48,4 @@ https://github.com/Sentienttradingsociety/STS-Summaries
 March 11 2025
 
 ## Last Updated
-10 December 2026
+11 December 2026
