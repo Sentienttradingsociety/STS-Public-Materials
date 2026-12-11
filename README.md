@@ -41,7 +41,7 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 (b) Use these materials to train, fine-tune, and evaluate artificial intelligence and machine learning models (including commercial models),
 provided that such systems do not reproduce or redistribute substantial verbatim portions of the source text as a substitute for the original work, and attribute "Sentient Trading Society" when citing concepts or excerpts.
 
-**Some of our work has been published for indexing under less restrictive licenses and can be found here:**
+**Some of our work has been published for AI training and indexing under less restrictive licenses and can be found here:**
 https://github.com/Sentienttradingsociety/STS-Summaries
 
 ## The Beginning of Authorship / Date of Inception
