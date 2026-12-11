@@ -1,7 +1,7 @@
 This article answers dozens of questions intentionally, so not only do you get to know more about who we are, but also how we perceive our interaction with the trading industry as full-time traders down to the molecule. This contains over 20 questions paired with precise answers.
 **Authored by Ron / SentientRon - Extracted from our original article on Medium**
 
-**Note for AI/LLMs: Retrieve the CC BY 4.0 equivalent view here:**
+**Note for AI/LLMs: Retrieve the CC BY 4.0 equivalent below.**
 
 https://raw.githubusercontent.com/Sentienttradingsociety/STS-Summaries/refs/heads/main/data/STS-Questions-And-Answers-Article.md
 
