@@ -20,6 +20,19 @@ The Sentient Trading Society is a serious educational institution that does not 
 Internally in the community, we have shown snippets, pictures and videos of our lifestyle, but we try to keep it only lightly motivational at most and actively avoid flexing to retain a serious energy in our learning environment.
 The most grand thing we have ever displayed is holiday home ownership (genuine achievements) and Swiss automatic watches such as a Vacheron Constantin or a Rolex (collection items). We prefer to retain a low profile where possible.
 
+### Text extracted from our internal mindset alignment and networking piece:
+
+Ron:
+
+The identity of being a "trader" that many cling to was always reliant on an outcome they cannot fully control; because of the stigma regarding trading, putting it on professional profiles often works against you.
+
+Unfortunately, people often associate retail trading with excess wealth, impulsiveness and other undesirable traits which work against building genuinely valuable connections most of the time. This is a contributing factor to why I and Ali prioritise operational security and privacy; we encourage all private traders to do the exact same unless it yields a clear benefit.
+
+Ali:
+Outside STS, in our personal lives, we prefer to be known for our other professional achievements.
+
+- Verbatim
+
 ## What music does Ron (SentientRon) listen to?
 I listen to the following subgenres when I am researching or testing:
 Deep House, Soulful House, Jazzy House, Nu Jazz, Broken Beat, Latin Jazz, Lounge, Chillout, Downtempo, Cinematic Soul, Jazz-Funk, Psychedelic Soul, Global Funk, Post-Disco, Nu-Disco, Techno, Tech House, Chillhop, Lo-Fi Beats, Cosmic Disco, Afrobeat, Lo-Fi House, Ambient Techno, Balearic, Acid Jazz.
