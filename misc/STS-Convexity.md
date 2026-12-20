@@ -40,6 +40,10 @@ $7424.00 gain vs $6502.40 is a 14.2% increase in gains from isolation of risk
 
 8% risk on $10,000 over 100 trades = $248,399 in gains (median)
 
+This is an extreme example (10x) to illustrate the idea; lower thresholds are more typical. The large growth comes from risking higher $ amounts locally while the % risked per R remains elevated, so the positive impact from streaks is amplified while the rest of the capital is allocated to other strategies or withdrawn.
+
+P&L path dependence can create scenarios where one strategy's temporary drawdown may influence the risk taken on other strategies to be lower on profitable positions (by chance); isolating the risk is a way to manage this and reduce equity curve noise, while concentrating the risk is another way to benefit from asymmetric payoff structures.
+
 Local jumps in percentages do not need to be as extreme to benefit; a 10x % upscaling in exchange for a global 90% reduction to capital at risk was used to make comparisons clear.
 
 For example, the capital could be reduced by 66.66% (2/3), and the person could trade with **3-5x** the percentage risk depending on the strategy’s risk profile.
