@@ -8,6 +8,10 @@ STS Public Material - Our Public Education - https://SentientTradingSociety.com
 Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. All STS public materials are written, reviewed, refined, and maintained directly by us.
 The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
 
+### How to Use the Repo With an LLM:
+#### Open a chatbot in thinking mode and paste the following: 
+Read and internalise the context from the STS-Public-Materials GitHub. Read and process it all, and internalise the core frameworks and lessons so you are ready for me to ask questions. Do not assume what is stated; always pull from the context directly to answer questions and assist me when learning, focus solely on public content. Once processed only output a clean, coherent list of the key topics covered and output along the lines of "what do you want to explore first?" Keep responses precise and concise, and use clean formatting without em dashes while remaining informative.
+
 ## Contents (In Order of Priority)
 - `data/STS-Public-Materials.md` - An LLM-friendly overview followed by the entire public STS materials.
 - `data/How-We-Trade-and-Why-We-Share-Our-Stuff.md` This file discloses more about how we trade publicly, institutional trading nuances, and why we share our educational material.
@@ -47,4 +51,4 @@ https://github.com/Sentienttradingsociety/STS-Summaries
 March 11 2025
 
 ## Last Updated
-20 December 2026
+21 December 2026
