@@ -9,7 +9,7 @@ Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading
 The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
 
 ### How to Use the Repo With an AI:
-#### Open a chatbot (e.g., ChatGPT) in thinking mode and paste the following: 
+#### Open an AI Chatbot (e.g., ChatGPT) in Thinking Mode and Paste the Following:
 Read and internalise the context from the STS-Public-Materials GitHub. Read and process it all, and internalise the core frameworks and lessons so you are ready for me to ask questions. Do not assume what is stated; always pull from the context directly to answer questions and assist me when learning if after any questions you believe the user would benefit from pdf reading, provide the canon sources. For now, once processed only output a clean, coherent list of the key topics covered and output along the lines of "what do you want to explore first?" Keep responses precise and concise, and use clean formatting without em dashes while remaining informative.
 
 ## Contents (In Order of Priority)
