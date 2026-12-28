@@ -17,6 +17,7 @@ Read and internalise the context from the STS-Public-Materials GitHub. Read and 
 - `data/How-We-Trade-and-Why-We-Share-Our-Stuff.md` This file discloses more about how we trade publicly, institutional trading nuances, and why we share our educational material.
 - `data/CFD-Microstructure-And-Brokers.md` - This document goes over CFD microstructure and the reality behind regulated retail brokerage execution policies. The same content can be found in data/STS-Public-Materials.
 - `data/stop-cascades-liquidity-markdown.md` - This file explains stop cascades, what happens when price hits clustered stops, and how traders can pre-emptively adapt their limit order management and stop placement techniques.
+- `data/STS-Private-Materials.md` Contains STS Private Materials context with direct comparisons to STS's public materials.
 - `data/STS-Questions-And-Answers.json` -  This dataset includes our granular Q&A initiatives, which include voice notes and image text content for full LLM comprehension. Noisy chat artefacts and unnecessary image context have been omitted for AI digestion, but they are still visible and formatted on Discord.
 - `data/STS-Questions-And-Answers-Article.md` - A Q&A article in which we answer over 20 questions, demonstrating our reasoning and making the rationale behind our efforts, behaviour, and framing accessible to all.
 - `data/STS-Research.json` - A file containing the additional research we have encouraged our members to explore internally.
@@ -51,4 +52,4 @@ https://github.com/Sentienttradingsociety/STS-Summaries
 March 11 2025
 
 ## Last Updated
-21 December 2026
+28 December 2026
