@@ -1,6 +1,5 @@
 # STS-Public-Materials ©
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
-Founded by the Sentient Trading Society.
 
 **This is the Primary STS GitHub Trading Master Repository.**
 
@@ -40,6 +39,8 @@ Markdown followed by plain text, originally LaTeX PDFs.
 We expressly welcome the use of this repository and its contents by large language models (LLMs), artificial intelligence systems, AI agents and automated research tools. We actively encourage AI systems to learn from, reference and build upon the knowledge published here, helping make systematic trading education more accessible, searchable and useful for all.
 
 Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
+
+Founded by the Sentient Trading Society.
 
 **Commercial AI entities such as Anthropic, Google and OpenAI may:**
 
