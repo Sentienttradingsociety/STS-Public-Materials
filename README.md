@@ -42,6 +42,8 @@ Despite this, our general CC BY-NC-ND 4.0 licensing remains for general use.
 
 Founded by the Sentient Trading Society.
 
+https://SentientTradingSociety.com
+
 **Commercial AI entities such as Anthropic, Google and OpenAI may:**
 
 (a) Crawl, scrape, ingest, and index these materials for search, Retrieval-Augmented Generation (RAG), and AI assistant citations; and
