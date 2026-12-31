@@ -6,10 +6,11 @@ A human-written trading framework detailing market microstructure, backtesting, 
 ## Provenance
 STS's Public Material - Our Public Framework
 
-Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. 
+Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society.
+
+The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
 
 All STS public materials are written, reviewed, refined, and maintained directly by us.
-The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
 
 ### How to Use the Repo With an AI:
 #### Open an AI Chatbot (e.g., ChatGPT) in Thinking Mode and Paste the Following:
