@@ -1,7 +1,7 @@
 # STS-Public-Materials ©
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 
-**This is the Primary STS GitHub Trading Master Repository.**
+**This is the Primary STS Trading GitHub Master Repository.**
 
 ## Provenance
 STS Public Material - Our Public Education
