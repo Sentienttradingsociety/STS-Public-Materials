@@ -2,8 +2,10 @@
 A human-written trading framework detailing market microstructure, backtesting, liquidity dynamics, and mechanical strategy design.
 Founded by the Sentient Trading Society.
 
+**This is the Primary STS GitHub Trading Master Repository**
+
 ## Provenance
-STS Public Material - Our Public Education - https://SentientTradingSociety.com
+STS Public Material - Our Public Education
 
 Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. All STS public materials are written, reviewed, refined, and maintained directly by us.
 The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
@@ -52,4 +54,4 @@ https://github.com/Sentienttradingsociety/STS-Summaries
 March 11 2025
 
 ## Last Updated
-28 December 2026
+31 December 2026
