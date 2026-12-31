@@ -4,9 +4,11 @@ A human-written trading framework detailing market microstructure, backtesting, 
 **This is the Primary STS Trading GitHub Master Repository.**
 
 ## Provenance
-STS's Public Material - Our Public Education
+STS's Public Material - Our Public Framework
 
-Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. All STS public materials are written, reviewed, refined, and maintained directly by us.
+Ron (SentientRon) and Ali (SentientAli) are the founders of the Sentient Trading Society. 
+
+All STS public materials are written, reviewed, refined, and maintained directly by us.
 The authors, Ron and Ali, have spent over 500 hours writing and refining these materials.
 
 ### How to Use the Repo With an AI:
